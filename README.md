@@ -2,16 +2,16 @@
 
 This is a ready-to-run project that analyzes the **StudentsPerformance.csv** dataset using **Pandas** and **Matplotlib**.
 
-## 📁 What’s inside
+##  What’s inside
 - `students_analysis.py` – main analysis script
 - `requirements.txt` – dependencies
 - `outputs/` – figures + summaries will be saved here after you run the script
 
-## 📥 Prerequisites
+## Prerequisites
 - Python 3.8+
 - The dataset file: **StudentsPerformance.csv** (from Kaggle: “Students Performance in Exams”)
 
-## 🚀 How to run (Windows / macOS / Linux)
+##  How to run (Windows / macOS / Linux)
 1. Place `StudentsPerformance.csv` in this folder (same level as `students_analysis.py`).
 2. Open a terminal/cmd **in this folder**.
 3. Install dependencies:
@@ -31,8 +31,3 @@ This is a ready-to-run project that analyzes the **StudentsPerformance.csv** dat
    - `eda_summary.txt`
    - `group_summary.csv`
 
-## 📝 Notes
-- The script is robust to minor filename differences. Keep the Kaggle CSV name as `StudentsPerformance.csv` for best results.
-- You can attach these figures to your internship report and write observations (e.g., “Reading and writing are highly correlated”).
-
-Good luck! ✨
